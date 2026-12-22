@@ -1,0 +1,36 @@
+{
+  "_comment": "Path ownership per role agent, read by the pr-policy check, the dispatcher and tools/project.py in devclef/oompah. Paths no role owns are owner-only: an agent PR that touches them fails the policy check.",
+  "shared": [
+    "README.md"
+  ],
+  "roles": {
+    "dev": [
+      "energy_automation/**",
+      "tests/**",
+      "main.py"
+    ],
+    "spec-author": [
+      ".kiro/specs/**"
+    ]
+  },
+  "descriptions": {
+    "dev": "confuoco engineer: the Python planner that decides when the accumulator tank's electric heaters run, and its tests.",
+    "qa": "confuoco independent reviewer: checks a PR against its ticket and README.md, writes .qa/verdict.json.",
+    "spec-author": "confuoco spec author: turns a feature request into requirements.md, design.md and tasks.md under .kiro/specs/. Writes no code."
+  },
+  "shell": [
+    "python3 *"
+  ],
+  "owner_only": [
+    "Dockerfile",
+    "requirements.txt",
+    "energy_automation/conf/**"
+  ],
+  "mcp": {},
+  "hooks": {},
+  "role_shell": {},
+  "exclude_from_size": [
+    ".kiro/specs/**"
+  ],
+  "max_changed_lines": 800
+}

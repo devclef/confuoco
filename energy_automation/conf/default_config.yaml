@@ -1,0 +1,24 @@
+---
+dehumidifier:
+  min_future_hours_available: 24
+  active_ratio: 0.5
+  max_humidity: 47.0
+  max_concurrent_hours: 24
+
+battery:
+  max_battery_runtime: 5
+
+trv_settings:
+  away_temp_array: [17, 17, 17.5]
+  home_temp_array: [17, 17.5, 17.5, 18, 18.5, 19]
+  sleep_temp_array: [17, 17.5, 17.5, 18]
+
+water_battery:
+  min_battery_temp: 34
+  max_battery_temp: 65
+  max_consecutive_hours: 4
+  heating_ratio: 3
+  lower_heating_ratio: 6
+  upper_heating_ratio: 3
+  heat_now_percent: 5
+  max_hours_without_heating: 20
